@@ -1,0 +1,3 @@
+Al realizar una petición POST hacia la ruta http://localhost:3000/reportes, el servidor toma los datos del cuerpo de la solicitud y genera dinámicamente un ID autoincremental basado en la longitud actual del array. Luego, guarda ese nuevo objeto dentro de la lista llamada 'reportes'.
+
+Cuando posteriormente realizamos una petición GET a la misma ruta, el servidor responde devolviendo un array en formato JSON que contiene la lista completa con todos los elementos almacenados en ese momento. Cabe destacar que, al tratarse de un almacenamiento temporal en memoria volatíl, si el proceso del servidor en Express se detiene o se reinicia desde la terminal, el array volverá a vaciarse y perderá la información registrada previamente.
